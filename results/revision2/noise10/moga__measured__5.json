@@ -1,0 +1,1 @@
+{"design": "moga", "level": "measured", "noise_seed": 5, "speed_rmse": 0.14469435927734975, "torque_pp_pct": 61.13594739880481, "sw_mean": 0.30307068687878286, "copper_mean": 3.7625692250208225, "imax_peak": 2.6176777240587246, "mpc_time_mean_us": 659.5712921410819, "feasible": true, "strict_valid": false, "elapsed_s": 258.655109167099}

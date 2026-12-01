@@ -1,0 +1,16 @@
+
+===== launch 2026-09-08 05:15:51 =====
+[2026-09-08 05:15:52] worker start  abl/proxy_bo_prior_only/seed=77  pid=18808
+  Protocol: 40 evals, 30 seeds, ['proxy_bo', 'direct_bo', 'random', 'moga']
+  Strict-valid: srmse≤0.12 AND tMPC≤560.0µs
+  Primary selection: lowest torque_pp_pct among strict-valid
+  [override] SV_TMPC_MAX disabled; strict-valid = feasible AND speed_rmse gate
+✓ Core functions (with strict-valid support)
+✓ Dual-track trial runners (primary=strict-valid by tpp)
+  [override] mpc_time_mean_us given zero weight in the merit (still recorded)
+    [01/40] m=100.000 best_m=inf sv_tpp=none X t=8s
+    [10/40] m=-0.607 best_m=-0.607 sv_tpp=37.8 SV t=6s
+    [20/40] m=-3.497 best_m=-3.497 sv_tpp=37.8 F t=6s
+    [30/40] m=-2.653 best_m=-4.159 sv_tpp=37.8 F t=6s
+    [40/40] m=-0.792 best_m=-4.159 sv_tpp=37.8 F t=6s
+[2026-09-08 05:22:23] worker done   abl/proxy_bo_prior_only/seed=77  elapsed=0.11 h

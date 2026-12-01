@@ -1,0 +1,1 @@
+{"design": "random", "level": "measured_x10", "noise_seed": 7, "speed_rmse": 0.6732143926428532, "torque_pp_pct": 227.1024829367743, "sw_mean": 0.2219445832639236, "copper_mean": 4.479625612146609, "imax_peak": 4.324319190219849, "mpc_time_mean_us": 676.207490679032, "feasible": true, "strict_valid": false, "elapsed_s": 260.883273601532}

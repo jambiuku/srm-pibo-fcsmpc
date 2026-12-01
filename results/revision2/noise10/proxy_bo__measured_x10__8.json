@@ -1,0 +1,1 @@
+{"design": "proxy_bo", "level": "measured_x10", "noise_seed": 8, "speed_rmse": 0.37044353267022195, "torque_pp_pct": 179.9636922490805, "sw_mean": 0.2018435226831029, "copper_mean": 4.818767514171601, "imax_peak": 3.7198212162302347, "mpc_time_mean_us": 1051.2169637338518, "feasible": true, "strict_valid": false, "elapsed_s": 393.54748249053955}

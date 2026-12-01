@@ -1,0 +1,16 @@
+
+===== launch 2026-09-08 00:16:58 =====
+[2026-09-08 00:16:58] worker start  main/random/seed=147  pid=3856
+  Protocol: 40 evals, 30 seeds, ['proxy_bo', 'direct_bo', 'random', 'moga']
+  Strict-valid: srmse≤0.12 AND tMPC≤560.0µs
+  Primary selection: lowest torque_pp_pct among strict-valid
+  [override] SV_TMPC_MAX disabled; strict-valid = feasible AND speed_rmse gate
+✓ Core functions (with strict-valid support)
+✓ Dual-track trial runners (primary=strict-valid by tpp)
+  [override] mpc_time_mean_us given zero weight in the merit (still recorded)
+    [01/40] m=93.592 best_m=inf sv_tpp=none X t=6s
+    [10/40] m=97.036 best_m=12.133 sv_tpp=none X t=6s
+    [20/40] m=100.000 best_m=0.720 sv_tpp=none X t=6s
+    [30/40] m=97.761 best_m=-2.931 sv_tpp=none X t=6s
+    [40/40] m=9.180 best_m=-2.931 sv_tpp=none F t=6s
+[2026-09-08 00:22:46] worker done   main/random/seed=147  elapsed=0.10 h

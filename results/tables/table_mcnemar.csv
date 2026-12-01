@@ -1,0 +1,7 @@
+s1,s2,b,c,p
+direct_bo,moga,11,1,0.00634765625
+direct_bo,proxy_bo,0,2,0.5
+direct_bo,random,7,2,0.1796875
+moga,proxy_bo,0,12,0.00048828125
+moga,random,4,9,0.266845703125
+proxy_bo,random,7,0,0.015625

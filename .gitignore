@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pkl
+*INVALID*
+results/regenerated/
+code/results_30seeds/
+code/matlab_500W.mat
+code/trace_dataset_7D_steady_v5.csv
+.DS_Store
+Thumbs.db
+desktop.ini

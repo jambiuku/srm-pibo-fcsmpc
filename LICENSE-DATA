@@ -1,0 +1,17 @@
+Data and results licence
+
+The contents of data/raw/, data/hil/recordings/ and results/ are
+Copyright (c) 2026 Franklin Sánchez, María Isabel Milanés-Montero, Enrique Romero-Cadaval,
+Cristian García, Alex Navas-Fonseca, Matías Alegría,
+and are licensed under the Creative Commons Attribution 4.0 International
+licence (CC BY 4.0).
+
+You are free to share and adapt this material for any purpose, provided you give
+appropriate credit (cite the article and this archive), provide a link to the
+licence, and indicate if changes were made.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Summary:         https://creativecommons.org/licenses/by/4.0/
+
+Source code in code/, scripts/ and data/hil/model/ is licensed separately under
+the MIT licence (see LICENSE).

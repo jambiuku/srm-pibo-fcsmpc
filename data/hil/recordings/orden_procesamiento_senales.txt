@@ -1,0 +1,25 @@
+Orden de procesamiento de señales:
+Variable.X = tiempo de simulación
+Variable.Y = variables medidas, estas son 19:
+w_ref
+w_medido
+IA
+IB
+IC
+ID
+Torque
+S1
+S2
+S3
+S4
+S5
+S6
+S7
+S8
+Overrun
+Task Call
+Turnaroundtime
+
+Nota, el tiempo de ejecución medio, máximo, percentil, se debe calcular en base al turnaroundtime que es el coeficiente más cercano 
+que entrega ControlDesk. Considera la LAtencia del incio,tiempo de ejecución y tiempo de interrupción. En un ambiente ideal es equivalente
+al tiempo de ejecución.

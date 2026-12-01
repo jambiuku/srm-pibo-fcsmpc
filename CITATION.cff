@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article and this archive."
+title: "Code and data for: Physics-Informed Bayesian Optimization of FCS-MPC Weights and Commutation Angles for Switched Reluctance Motor Drives"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/jambiuku/srm-pibo-fcsmpc"
+authors:
+  - family-names: Sánchez
+    given-names: Franklin
+    affiliation: "Universidad de las Fuerzas Armadas ESPE"
+  - family-names: Milanés-Montero
+    given-names: María Isabel
+    affiliation: "University of Extremadura"
+  - family-names: Romero-Cadaval
+    given-names: Enrique
+    affiliation: "University of Extremadura"
+  - family-names: García
+    given-names: Cristian
+    affiliation: "Universidad de Talca"
+  - family-names: Navas-Fonseca
+    given-names: Alex
+    affiliation: "University of Chile"
+  - family-names: Alegría
+    given-names: Matías
+    affiliation: "University of Chile"
+keywords:
+  - switched reluctance motor
+  - finite-control-set model predictive control
+  - Bayesian optimization
+  - hardware-in-the-loop
