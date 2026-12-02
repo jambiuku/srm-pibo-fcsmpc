@@ -33,7 +33,8 @@ results/
   main/logs/                          one console log per run (240 files)
   tables/                             statistical and robustness tables as produced by the notebook
   figures/                            figures produced by the notebook (PDF + PNG)
-  revision2/                          equal-compute baselines and 10-seed noise study
+  revision/                           review round 1: extra BO arms, noise study, load step, OP1 sim-vs-HIL
+  revision2/                          review round 2: equal-compute baselines and 10-seed noise study
 scripts/
   regenerate_tables.py                rebuilds the statistical tables from the raw CSVs and compares them
 ```
@@ -99,6 +100,13 @@ The remaining tables cannot be rebuilt from CSVs alone, because they require new
 - `table_unseen_ops.csv` (unseen operating points)
 - `table_cost.csv` (uses measured wall-clock time per evaluation)
 
+The results in `results/revision/` are raw outputs of `code/srm_revision.py`. The printed summary is in `revision_summary.txt`:
+
+- `rev_results.csv`: additional BO arms, 30 seeds each (150 rows). These are `gp_bo` and the Proxy BO sensitivity variants `proxy_bo_ninit10`, `proxy_bo_ninit20`, `proxy_bo_xi0.001` and `proxy_bo_xi0.1`. The columns match `benchmark_v4_7d_results.csv`.
+- `noise_results.csv` and `noise/*.json`: measurement-noise study for each design and noise level (current, position, speed, combined).
+- `loadstep_results.csv`, `loadstep_trace_*.npz` and `fig_loadstep.*`: load step at 700 rpm, 2 to 3 N·m, for each selected design and a hand-tuned reference. The `.npz` files hold the simulated waveforms.
+- `fig5_op1_metrics.csv`, `fig5_trace_*.npz` and `fig6_waveforms_v2.*`: OP1 simulation metrics computed in the same way as the HIL post-processing, for comparison with the HIL records.
+
 The results in `results/revision2/` are raw outputs of `code/srm_revision2.py`:
 
 - `equal_results.csv`: equal-total-compute baselines, one row per run, with 29 and 28 rows in this snapshot
@@ -150,7 +158,7 @@ ch = [f[r][()].ravel() for r in g["Y"]["Data"][:, 0]]   # 19 channels
 - `*.pkl` checkpoints. They are intermediate optimiser state, all their information is in the CSVs, and loading pickles from an untrusted source can execute code.
 - Files marked `INVALID`. They come from a superseded run.
 - The pre-v5 simulator, which is superseded by `..._v5.py`.
-- Outputs of `srm_revision.py` (`results_30seeds/revision/`) and the robustness, unseen-point and identifiability outputs of `srm_revision2.py` (`robust5.csv`, `unseen5.csv`, `jdt_identifiability.csv`). These will be added in a later version of this repository.
+- The five-design robustness, unseen-point and identifiability outputs of `srm_revision2.py` (`robust5.csv`, `unseen5.csv`, `jdt_identifiability.csv`). These will be added in a later version of this repository.
 
 ## Licence
 

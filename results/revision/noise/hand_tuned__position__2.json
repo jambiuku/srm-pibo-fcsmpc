@@ -1,0 +1,1 @@
+{"design": "hand_tuned", "level": "position", "noise_seed": 2, "speed_rmse": 999.0, "torque_pp_pct": 471.7079814761716, "sw_mean": 444.2061746904326, "copper_mean": 447.1362885712037, "imax_peak": 445.5879170455526, "mpc_time_mean_us": 866.6972569227686, "feasible": false, "strict_valid": false, "elapsed_s": 247.64391112327576}
